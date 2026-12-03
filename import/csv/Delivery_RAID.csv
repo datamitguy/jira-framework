@@ -1,0 +1,8 @@
+Summary,Issue Type,Project Key,RAID Type,Value Stream and Sub-Value Stream,Supplier Value Stream and Sub Value Stream,Status,RAG Status,Probability,Impact,ROAM Response,Due Date,Baseline End Date,"Relates to (summary, helper)",Relates to (key)
+Disbursement team loses two engineers in February,Delivery RAID,PLAT,Risk,Platform Delivery -> Disbursement,,In Progress,Amber,High,High,Owned,2027-01-29,,Access roles for Disbursement,
+Conditions API needed by Disbursement before sprint 3,Delivery RAID,PLAT,Dependency,Platform Delivery -> Disbursement,Platform Delivery -> Controls,In Progress,Amber,,High,,2027-02-12,2027-02-26,Disbursement pre-checks read conditions,
+Threshold data quality is unknown for legacy facilities,Delivery RAID,PLAT,Assumption,Platform Delivery -> Monitoring,,Backlog,Amber,,Medium,,2027-01-22,,Watch-list triggers from threshold breaches,
+Threshold feed test environment not available,Delivery RAID,PLAT,Issue,Platform Delivery -> Monitoring,Platform Delivery -> Controls,In Progress,Red,,High,,2027-01-15,,Threshold breach trigger in Monitoring,
+Audit may widen scope of A-1 to disbursement approvals,Delivery RAID,PLAT,Risk,Platform Delivery -> Controls,,In Progress,Green,Low,High,Accepted,2027-03-05,,Avoid audit risk through access control,
+Account identifiers shared with Recovery,Delivery RAID,PLAT,Dependency,Platform Delivery -> Recovery,Platform Delivery -> Monitoring,Backlog,Green,,Medium,,2027-03-12,,Recovery cases linked to problem accounts,
+Approved terms available to the document template,Delivery RAID,PLAT,Dependency,Platform Delivery -> Documents,Platform Delivery -> Origination,In Progress,Green,,Medium,,2027-02-19,2027-02-05,Documents generated from approved terms,

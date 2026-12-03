@@ -1,0 +1,9 @@
+Summary,Issue Type,Project Key,Epic Link,Story Points
+Second approver must differ from first approver,Story,ORIG,Access roles for Origination,5
+Approval history shows both approvers,Story,ORIG,Access roles for Origination,3
+Reject own submission at approval step,Story,ORIG,Access roles for Origination,3
+Disbursement request needs a second approver,Story,DISB,Access roles for Disbursement,8
+Approver cannot edit amount after first approval,Story,DISB,Access roles for Disbursement,5
+Second approver sees stale amount after edit,Bug,DISB,Access roles for Disbursement,3
+Trigger fires when threshold test fails,Story,MON,Threshold breach trigger in Monitoring,8
+Trigger suppressed for waived thresholds,Story,MON,Threshold breach trigger in Monitoring,5

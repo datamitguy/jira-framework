@@ -1,0 +1,5 @@
+Summary,Issue Type,Project Key,Status,Description,Value Stream and Sub-Value Stream,RAG Status,Start Date,End Date,Due Date,Labels,User/Business Value Score,Time Criticality Score,Risk Reduction / Opportunity Enablement Score,Job Size Score,WSJF (check only)
+Avoid audit risk through access control,VS Epic,PLAT,Implementing,"Access to every approval step is controlled and evidenced, closing the open audit points.",Platform Delivery -> Controls,Green,2027-01-04,2027-12-17,2027-12-17,regulatory,13,13,8,8,
+One view of conditions from approval to disbursement,VS Epic,PLAT,Implementing,Conditions set at approval are visible and enforced at disbursement without re-keying.,Platform Delivery -> Disbursement,Amber,2027-01-04,2027-09-24,2027-09-24,,8,5,5,13,
+Earlier warning on deteriorating accounts,VS Epic,PLAT,Implementing,Relationship managers see watch-list triggers a month sooner.,Platform Delivery -> Monitoring,Green,2027-01-04,2028-03-31,2028-03-31,,8,8,5,8,
+Run and improve 2027,VS Epic,PLAT,Implementing,"Standing home for upkeep work. No Target PI, no commitment.",Platform Delivery -> Origination,Green,2027-01-04,2027-12-31,2027-12-31,,1,1,1,1,
