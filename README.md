@@ -45,12 +45,4 @@ All project keys, names, dates and numbers in these files are placeholders or mo
 
 ## Separate topic: data lineage on the low-code platform
 
-The [data-lineage/](data-lineage/) folder is a separate piece of work from the Jira framework. It covers how to recover data lineage and ownership on a low-code platform whose tables have grown without control.
-
-| File | What it is for |
-| --- | --- |
-| [data-lineage/LINEAGE_WHITE_PAPER.md](data-lineage/LINEAGE_WHITE_PAPER.md) | The white paper: a knowledge graph method for data lineage, golden sources and governance on low-code platforms, with Microsoft Power Platform as the reference implementation. Sixteen sections with sources. The two figures are in [data-lineage/figures/](data-lineage/figures/). |
-| [data-lineage/ANALYST_GUIDE.md](data-lineage/ANALYST_GUIDE.md) | The procedure for the data analyst: sixteen steps in order, from requesting the inputs to the monthly re-run, with what goes in, what comes out and what to check at each step. |
-| [data-lineage/lending-lineage-demo.html](data-lineage/lending-lineage-demo.html) | A single-file demo of the views the paper describes, on invented data: application map, swimlanes, network, ownership matrix and control findings. Download it and open it in a browser. |
-
-All applications, tables and columns in the demo are invented.
+The data lineage work has moved to its own repository: [datamitguy/data-lineage](https://github.com/datamitguy/data-lineage). It holds the white paper, the analyst guide, the demo and a lineage lab built on two public data dictionaries.
